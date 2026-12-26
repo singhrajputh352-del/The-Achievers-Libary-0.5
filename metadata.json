@@ -1,0 +1,6 @@
+{
+  "name": "The Archivers Library",
+  "description": "Offline private library management app for student rosters, memberships, UPI and cash payments, financial reports, and local backups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

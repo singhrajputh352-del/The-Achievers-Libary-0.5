@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">The Archivers Library</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_students">Students</string>
+    <string name="nav_seats">Seats</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_settings">Settings</string>
+    <string name="action_add_student">Add Student</string>
+    <string name="action_edit_student">Edit Student</string>
+    <string name="action_delete_student">Delete Student</string>
+    <string name="action_archive_student">Archive Student</string>
+    <string name="action_unarchive_student">Restore Student</string>
+    <string name="action_record_payment">Record Payment</string>
+    <string name="action_renew_membership">Renew Membership</string>
+    <string name="cd_library_banner">The Archivers Library reading hall illustration</string>
+    <string name="cd_back_button">Navigate back</string>
+    <string name="cd_clear_search">Clear search query</string>
+    <string name="cd_pick_date">Choose date</string>
+    <string name="cd_ledger_protected">Payment history is protected from accidental deletion</string>
+</resources>
